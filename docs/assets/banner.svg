@@ -1,9 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="t d">
-<title id="t">NeuralMate — conversational AI with voice and memory</title><desc id="d">An illustrative speech waveform becomes a message and a spoken AI response, with earlier chat messages shown behind them.</desc>
-<defs><clipPath id="bounds"><rect width="1200" height="350" rx="28"/></clipPath></defs><g clip-path="url(#bounds)"><rect width="1200" height="350" fill="#101427"/><circle cx="607" cy="181" r="169" fill="#272341"/><circle cx="607" cy="181" r="206" fill="none" stroke="#8466bb" stroke-opacity=".24" stroke-width="2"/><circle cx="607" cy="181" r="233" fill="none" stroke="#8466bb" stroke-opacity=".15" stroke-width="2"/>
-<g transform="translate(47 54) rotate(-7)"><rect width="278" height="102" rx="19" fill="#2d2c4c" stroke="#6561a4" stroke-width="2"/><text x="17" y="29" font-family="system-ui,sans-serif" font-size="18" fill="#c9c5f5">Earlier conversation</text><path d="M20 48h195m-195 17h156m-156 17h180" stroke="#847eb5" stroke-width="5" stroke-linecap="round"/></g>
-<g transform="translate(80 190)"><path d="M0 34h18l10-14 15 22 12-39 17 56 12-43 16 18 10-13 13 13h39" stroke="#54e0c6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="172" y="0" width="135" height="65" rx="32" fill="#184e51"/><path d="M194 34h98" stroke="#b7f4e4" stroke-width="5" stroke-linecap="round"/><text x="239" y="86" text-anchor="middle" fill="#a4dfd3" font-family="system-ui,sans-serif" font-size="17">VOICE INPUT</text></g>
-<g transform="translate(840 102) rotate(6)"><path d="M0 24Q0 0 24 0H258Q282 0 282 24V82Q282 106 258 106H44L18 126 20 106Q0 106 0 82Z" fill="#efe8ff"/><g fill="#3c3159" font-family="system-ui,sans-serif"><text x="23" y="36" font-size="17" font-weight="700">ASSISTANT REPLY</text><text x="23" y="69" font-size="25" font-weight="600">Let's work on it.</text></g></g>
-<path d="M822 253h11l12 18 10-37 15 52 15-45 16 23 11-12 11 1h121" fill="none" stroke="#c5a9ff" stroke-width="4" stroke-linecap="round"/>
-<g font-family="system-ui,sans-serif" text-anchor="middle"><text x="600" y="137" fill="#bca9ff" font-size="19" font-weight="700" letter-spacing="4">LISTEN · CHAT · REMEMBER</text><text x="600" y="200" font-size="65" font-weight="750" fill="#fff">NeuralMate</text><text x="600" y="240" font-size="26" fill="#dcd2f7">A voice-enabled AI assistant</text></g>
-<path d="M388 223L429 223M768 208h52" stroke="#8d79ae" stroke-width="2" stroke-dasharray="5 6"/><g fill="#bca9ff"><circle cx="429" cy="223" r="5"/><circle cx="768" cy="208" r="5"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">NeuralMate</title><desc id="d">A single translucent violet speech bubble floats in concentric voice ripples, its illuminated waveform evoking a conversational voice-enabled AI assistant.</desc>
+<defs>
+<radialGradient id="space" cx=".55" cy=".47" r=".78"><stop stop-color="#30254b"/><stop offset=".55" stop-color="#1b1833"/><stop offset="1" stop-color="#0d1020"/></radialGradient>
+<radialGradient id="aura"><stop stop-color="#c6a9ff" stop-opacity=".5"/><stop offset=".5" stop-color="#8161d4" stop-opacity=".16"/><stop offset="1" stop-color="#8161d4" stop-opacity="0"/></radialGradient>
+<linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3d1ff"/><stop offset=".28" stop-color="#a991ed"/><stop offset=".55" stop-color="#7161bb"/><stop offset="1" stop-color="#473478"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
+</defs><g clip-path="url(#clip)"><rect width="1200" height="340" fill="url(#space)"/>
+<circle cx="600" cy="132" r="250" fill="url(#aura)"/>
+<g fill="none" stroke="#c1a5fb"><ellipse cx="600" cy="118" rx="288" ry="102" stroke-width="2" opacity=".32"/><ellipse cx="600" cy="118" rx="380" ry="145" stroke-width="1.5" opacity=".2"/><ellipse cx="600" cy="118" rx="489" ry="182" stroke-width="1" opacity=".14"/></g>
+<g fill="#d3c0ff"><circle cx="212" cy="113" r="3" opacity=".8"/><circle cx="359" cy="39" r="4"/><circle cx="845" cy="72" r="3.5"/><circle cx="978" cy="132" r="2.7"/><circle cx="147" cy="202" r="2" opacity=".6"/></g>
+<ellipse cx="600" cy="175" rx="155" ry="23" fill="#100f2a" opacity=".5"/>
+<g transform="translate(600 91)">
+<path d="M-163-54Q-163-88-126-88H126Q163-88 163-51V30Q163 64 126 64H35L-24 105-12 64H-126Q-163 64-163 30Z" fill="#291c52" opacity=".9" transform="translate(4 12)"/>
+<path d="M-163-54Q-163-88-126-88H126Q163-88 163-51V30Q163 64 126 64H35L-24 105-12 64H-126Q-163 64-163 30Z" fill="url(#shell)" stroke="#ede4ff" stroke-width="2"/>
+<path d="M-148-45Q-147-75-114-75H109Q140-75 146-57V-35Q-10-72-148-33Z" fill="url(#shine)"/>
+<path d="M-131-3H-112L-100-21-86 18-64-43-44 33-28-18-10 1 4-16 24 36 44-49 60 22 81-10 96-3H132" stroke="#f7f0ff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<path d="M-131-3H-112L-100-21-86 18-64-43-44 33-28-18-10 1 4-16 24 36 44-49 60 22 81-10 96-3H132" stroke="#e9fff9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</g>
+<g font-family="system-ui,-apple-system,sans-serif" text-anchor="middle"><text x="600" y="269" font-size="88" font-weight="800" letter-spacing="-5" fill="#fbf9ff">NeuralMate</text><text x="600" y="310" font-size="28" font-weight="450" fill="#ddd1fc">A voice-enabled AI companion.</text></g>
+</g></svg>
