@@ -1,22 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
-<title id="t">NeuralMate</title><desc id="d">A single translucent violet speech bubble floats in concentric voice ripples, its illuminated waveform evoking a conversational voice-enabled AI assistant.</desc>
-<defs>
-<radialGradient id="space" cx=".55" cy=".47" r=".78"><stop stop-color="#30254b"/><stop offset=".55" stop-color="#1b1833"/><stop offset="1" stop-color="#0d1020"/></radialGradient>
-<radialGradient id="aura"><stop stop-color="#c6a9ff" stop-opacity=".5"/><stop offset=".5" stop-color="#8161d4" stop-opacity=".16"/><stop offset="1" stop-color="#8161d4" stop-opacity="0"/></radialGradient>
-<linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3d1ff"/><stop offset=".28" stop-color="#a991ed"/><stop offset=".55" stop-color="#7161bb"/><stop offset="1" stop-color="#473478"/></linearGradient>
-<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
-</defs><g clip-path="url(#clip)"><rect width="1200" height="340" fill="url(#space)"/>
-<circle cx="600" cy="132" r="250" fill="url(#aura)"/>
-<g fill="none" stroke="#c1a5fb"><ellipse cx="600" cy="118" rx="288" ry="102" stroke-width="2" opacity=".32"/><ellipse cx="600" cy="118" rx="380" ry="145" stroke-width="1.5" opacity=".2"/><ellipse cx="600" cy="118" rx="489" ry="182" stroke-width="1" opacity=".14"/></g>
-<g fill="#d3c0ff"><circle cx="212" cy="113" r="3" opacity=".8"/><circle cx="359" cy="39" r="4"/><circle cx="845" cy="72" r="3.5"/><circle cx="978" cy="132" r="2.7"/><circle cx="147" cy="202" r="2" opacity=".6"/></g>
-<ellipse cx="600" cy="175" rx="155" ry="23" fill="#100f2a" opacity=".5"/>
-<g transform="translate(600 91)">
-<path d="M-163-54Q-163-88-126-88H126Q163-88 163-51V30Q163 64 126 64H35L-24 105-12 64H-126Q-163 64-163 30Z" fill="#291c52" opacity=".9" transform="translate(4 12)"/>
-<path d="M-163-54Q-163-88-126-88H126Q163-88 163-51V30Q163 64 126 64H35L-24 105-12 64H-126Q-163 64-163 30Z" fill="url(#shell)" stroke="#ede4ff" stroke-width="2"/>
-<path d="M-148-45Q-147-75-114-75H109Q140-75 146-57V-35Q-10-72-148-33Z" fill="url(#shine)"/>
-<path d="M-131-3H-112L-100-21-86 18-64-43-44 33-28-18-10 1 4-16 24 36 44-49 60 22 81-10 96-3H132" stroke="#f7f0ff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-<path d="M-131-3H-112L-100-21-86 18-64-43-44 33-28-18-10 1 4-16 24 36 44-49 60 22 81-10 96-3H132" stroke="#e9fff9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>NeuralMate</title><desc>A microphone connected to a stack of saved conversations.</desc>
+<path fill="#f3eaff" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#321957">
+<text x="45" y="151" font-size="99" font-weight="bold" letter-spacing="-5">NeuralMate</text>
+<text x="51" y="212" font-size="33">Voice chat with memory</text>
 </g>
-<g font-family="system-ui,-apple-system,sans-serif" text-anchor="middle"><text x="600" y="269" font-size="88" font-weight="800" letter-spacing="-5" fill="#fbf9ff">NeuralMate</text><text x="600" y="310" font-size="28" font-weight="450" fill="#ddd1fc">A voice-enabled AI companion.</text></g>
-</g></svg>
+<path stroke="#593299" fill="none" stroke-width="10" d="M738 250q65 45 118-10t99-58"/>
+<path fill="#aea0ed" d="M971 37h174v136H971z"/>
+<path fill="#8666cc" d="M943 66h174v136H943z"/>
+<path fill="#593299" d="M914 96h174v136H967l-38 38v-38h-15z"/>
+<path stroke="white" stroke-width="10" d="M941 134h117m-117 28h85m-85 28h103"/>
+<rect x="690" y="34" width="99" height="151" rx="49" fill="#593299"/>
+<path stroke="#321957" stroke-width="12" fill="none" stroke-linecap="round" d="M662 122a78 88 0 0 0 156 0M740 210v40m-43 0h86"/>
+<path stroke="#f3eaff" stroke-width="8" d="M689 85h29m-29 26h29m-29 26h29m42 0h30m-30-26h30m-30-26h30"/>
+</svg>
